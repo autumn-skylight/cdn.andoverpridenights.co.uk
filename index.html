@@ -7,72 +7,35 @@
     <meta name="robots" content="noindex">
     <title>Inactive page | Andover Pride Nights</title>
     <link rel="icon" href="images/logos/andover-pride-nights-final-logo.ico" type="image/x-icon">
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            padding: 24px;
-            background-color: #65113f;
-            color: #ffffff;
-        }
-
-        .container {
-            text-align: center;
-            width: min(100%, 520px);
-            border: 1px solid #eadcf0;
-            padding: 40px 32px;
-            background-color: #65113f;
-            border-radius: 12px;
-        }
-
-        h1 {
-            font-size: clamp(2rem, 8vw, 3rem);
-            margin: 0 0 16px;
-        }
-
-        p {
-            margin: 0 0 28px;
-            line-height: 1.6;
-        }
-
-        .home-link {
-            display: inline-block;
-            padding: 12px 20px;
-            border: 2px solid #ffffff;
-            border-radius: 6px;
-            color: #65113f;
-            background-color: #ffffff;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        .home-link:hover,
-        .home-link:focus-visible {
-            color: #ffffff;
-            background-color: transparent;
-        }
-
-        .home-link:focus-visible {
-            outline: 3px solid #eadcf0;
-            outline-offset: 4px;
-        }
-    </style>
+    <link rel="stylesheet" href="/src/css/style.css">
 </head>
 
 <body>
-    <main class="container">
-        <h1>This page is inactive</h1>
-        <p>This address is not linked to an active page. Please return to the Andover Pride Nights home page.</p>
-        <a class="home-link" href="https://andoverpridenights.co.uk/">Go back home</a>
+    <header class="site-header">
+        <a class="wordmark" href="https://andoverpridenights.co.uk/" aria-label="Andover's Pride Nights home">
+            <img class="wordmark-logo" src="images/logos/andover-pride-nights-logo-trans-white.png"
+                alt="Andover's Pride Nights">
+        </a>
+    </header>
+    <main class="body">
+        <div class="container">
+            <h1>This page is inactive</h1>
+            <p>This address is not linked to an active page. Please return to the Andover Pride Nights home page.</p>
+            <a class="home-link" href="https://andoverpridenights.co.uk/">Go back home</a>
+        </div>
     </main>
+    <footer class="site-footer">
+        <a class="footer-brand" href="https://andoverpridenights.co.uk/" aria-label="Andover's Pride Nights home">
+            <img class="footer-logo" src="images/logos/andover-pride-nights-logo-trans-white.png"
+                alt="Andover's Pride Nights">
+        </a>
+        <p>A welcoming, inclusive space to connect in Andover.</p>
+        <nav class="footer-links" aria-label="Legal">
+            <a href="https://andoverpridenights.co.uk/terms/terms.html">Terms &amp; conditions</a>
+            <a href="https://andoverpridenights.co.uk/terms/privacy-policy.html">Privacy policy</a>
+        </nav>
+        <span class="footer-age">18+</span>
+    </footer>
 </body>
 
 </html>
